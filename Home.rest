@@ -1,0 +1,8 @@
+===========================================
+Pothos demonstrations
+===========================================
+
+This toolkit hosts demonstration applications for Pothos
+with accompanying tutorials hosted on this project's wiki.
+Demonstrations will cover simple receive applications and two-way communications demos.
+The applications will typically be graphical for use with Pothos GUI.
