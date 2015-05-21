@@ -6,6 +6,15 @@ This demo project demodulates a live WBFM audio signal from an SDR source.
 The audio is streamed to a the audio sink block so the user can listen to live FM radio.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+Download the demo
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Find the resource files for this Simple FM Demod project here.
+The directory contains a saved Pothos GUI topology design:
+
+* https://github.com/pothosware/pothos-demos/tree/master/simple_fm_demod
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^
 Control panel tab
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 
