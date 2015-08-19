@@ -1,0 +1,27 @@
+=================================
+Modem Example 0
+=================================
+
+Demonstrate the use of a communications layer using simple modulation and bursts to send user datagrams over the air.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+Download the demos
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Find the resource files for the modem demonstrations here:
+
+* https://github.com/pothosware/pothos-demos/tree/master/modem_examples
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+Transmit chain
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-demos/images/modem0_txdata.png
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+Receive chain
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-demos/images/modem0_rxdata.png
