@@ -6,3 +6,7 @@ This toolkit hosts demonstration applications for Pothos
 with accompanying tutorials hosted on this project's wiki.
 Demonstrations will cover simple receive applications and two-way communications demos.
 The applications will typically be graphical for use with Pothos GUI.
+
+* https://github.com/pothosware/pothos-demos/wiki/Filter-Design
+* https://github.com/pothosware/pothos-demos/wiki/Modem-Example0
+* https://github.com/pothosware/pothos-demos/wiki/Simple-FM-Demod
