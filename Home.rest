@@ -11,5 +11,7 @@ The applications will typically be graphical for use with Pothos GUI.
 * https://github.com/pothosware/pothos-demos/wiki/Modem-Example0
 * https://github.com/pothosware/pothos-demos/wiki/Simple-FM-Demod
 * `Bluetooth LE and power switch control demo`_
+* `LoRa PHY layer blocks and modem demos`_
 
 .. _`Bluetooth LE and power switch control demo`: http://www.rs-online.com/designspark/electronics/eng/blog/an-intel-powered-wireless-multi-tool-for-the-iot-part-2
+.. _`LoRa PHY layer blocks and modem demos`: https://myriadrf.org/blog/lora-modem-limesdr/
