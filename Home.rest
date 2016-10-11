@@ -14,8 +14,10 @@ The applications will typically be graphical for use with Pothos GUI.
 * `Bluetooth LE and power switch control demo`_
 * `LoRa PHY layer blocks and modem demos`_
 * `Demo C++ block using JIT compiler`_
+* `Demo Python block - no compiler needed`_
 
 .. _`Cross language boundaries with custom types in Python and C++`: https://github.com/pothosware/pothos-demos/tree/master/custom_types#custom-types-demo
 .. _`Bluetooth LE and power switch control demo`: http://www.rs-online.com/designspark/electronics/eng/blog/an-intel-powered-wireless-multi-tool-for-the-iot-part-2
 .. _`LoRa PHY layer blocks and modem demos`: https://myriadrf.org/blog/lora-modem-limesdr/
 .. _`Demo C++ block using JIT compiler`: https://github.com/pothosware/pothos-demos/blob/master/jit_cpp_block/README.md
+.. _`Demo Python block - no compiler needed`: https://github.com/pothosware/pothos-demos/blob/master/jit_python_block/README.md
