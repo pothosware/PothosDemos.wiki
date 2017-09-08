@@ -7,17 +7,17 @@ with accompanying tutorials hosted on this project's wiki.
 Demonstrations will cover simple receive applications and two-way communications demos.
 The applications will typically be graphical for use with Pothos GUI.
 
-* https://github.com/pothosware/pothos-demos/wiki/Filter-Design
-* https://github.com/pothosware/pothos-demos/wiki/Modem-Example0
-* https://github.com/pothosware/pothos-demos/wiki/Simple-FM-Demod
+* https://github.com/pothosware/PothosDemos/wiki/Filter-Design
+* https://github.com/pothosware/PothosDemos/wiki/Modem-Example0
+* https://github.com/pothosware/PothosDemos/wiki/Simple-FM-Demod
 * `Cross language boundaries with custom types in Python and C++`_
 * `Bluetooth LE and power switch control demo`_
 * `LoRa PHY layer blocks and modem demos`_
 * `Demo C++ block using JIT compiler`_
 * `Demo Python block - no compiler needed`_
 
-.. _`Cross language boundaries with custom types in Python and C++`: https://github.com/pothosware/pothos-demos/tree/master/custom_types#custom-types-demo
+.. _`Cross language boundaries with custom types in Python and C++`: https://github.com/pothosware/PothosDemos/tree/master/custom_types#custom-types-demo
 .. _`Bluetooth LE and power switch control demo`: http://www.rs-online.com/designspark/electronics/eng/blog/an-intel-powered-wireless-multi-tool-for-the-iot-part-2
 .. _`LoRa PHY layer blocks and modem demos`: https://myriadrf.org/blog/lora-modem-limesdr/
-.. _`Demo C++ block using JIT compiler`: https://github.com/pothosware/pothos-demos/blob/master/jit_cpp_block/README.md
-.. _`Demo Python block - no compiler needed`: https://github.com/pothosware/pothos-demos/blob/master/jit_python_block/README.md
+.. _`Demo C++ block using JIT compiler`: https://github.com/pothosware/PothosDemos/blob/master/jit_cpp_block/README.md
+.. _`Demo Python block - no compiler needed`: https://github.com/pothosware/PothosDemos/blob/master/jit_python_block/README.md

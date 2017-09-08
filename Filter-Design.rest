@@ -10,7 +10,7 @@ Download the demos
 
 Find the resource files for the filter demonstrations here:
 
-* https://github.com/pothosware/pothos-demos/tree/master/filter_design
+* https://github.com/pothosware/PothosDemos/tree/master/filter_design
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 Freq translating filter
@@ -19,4 +19,4 @@ Freq translating filter
 The frequency translating filter is an FIR filter with a configurable frequency shift -- useful for channel selection.
 This design demonstrates the frequency translation property in-action with configurable sliders for a test tone and the filter's center frequency.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-demos/images/test_freq_xlating_filter.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosDemos/images/test_freq_xlating_filter.png

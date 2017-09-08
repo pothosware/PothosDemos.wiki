@@ -10,7 +10,7 @@ Download the demos
 
 Find the resource files for the modem demonstrations here:
 
-* https://github.com/pothosware/pothos-demos/tree/master/modem_examples
+* https://github.com/pothosware/PothosDemos/tree/master/modem_examples
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 Transmit chain
@@ -25,7 +25,7 @@ The transmit chain modules a user-provided payload from an input chat box. The m
 * The FIR filter performs pulse shaping and interpolation to 4 samples per symbol.
 * Finally the burst timer schedules burst transmission for the SDR sink block.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-demos/images/modem0_txdata.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosDemos/images/modem0_txdata.png
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 Receive chain
@@ -38,4 +38,4 @@ The receiver chain demodulates the QPSK and sends the user's payload to the outp
 * The stream of symbols are converted into the packet domain as a packet of symbols.
 * The packet of symbols is converted into a packet of bytes containing the user's message.
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-demos/images/modem0_rxdata.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosDemos/images/modem0_rxdata.png
