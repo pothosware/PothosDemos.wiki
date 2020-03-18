@@ -3,7 +3,7 @@ Simple FM Demod
 =================================
 
 This demo project demodulates a live WBFM audio signal from an SDR source.
-The audio is streamed to a the audio sink block so the user can listen to live FM radio.
+The audio is streamed to the audio sink block so the user can listen to live FM radio.
 
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
 Download the demo
